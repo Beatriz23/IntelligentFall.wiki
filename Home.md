@@ -3,6 +3,7 @@
 ###  El proyecto consiste en chaleco de seguridad inteligente para motociclistas y ciclistas, elaborado con Adafruit Flora. Teniendo en cuenta el índice elevado de accidentes viales a causa de la poca visibilidad de los ciclistas y/o motociclistas en las noches, debido a la escasez de equipo de seguridad que permita su señalización correspondiente para prevenir y reducir los percances vehiculares. 
 
 **¿Porqué?** 
+
 Este proyecto tienen la intención de prevenir accidentes, en México cada día atropellan a 20 ciclistas siendo un total de 7300 al año, de los cuales 200 de ellos pierden la vida por dicha causa, por lo tanto, son considerados el segundo grupo más vulnerable en la categoría de accidentes de tránsito, sólo después de los peatones, según datos del Consejo Nacional para la Prevención de Accidentes (CONAPRA).
 
 Se considera un proyecto de ingeniería ambiental, ya que cumple con las características principales:
