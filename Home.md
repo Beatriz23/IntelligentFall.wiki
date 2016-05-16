@@ -27,6 +27,7 @@ Se considera un proyecto de ingeniería ambiental, ya que cumple con las caracte
 * Móvil con Android
 
 Alcance
-El proyecto no fue completado debido a ciertas dificultades, lo parte realizada del proyecto fueron 
+El proyecto no fue completado debido a ciertas dificultades, lo parte realizada del proyecto fueron el envio de señales en neopixeles en serie y paralelo.. 
+
 
 
