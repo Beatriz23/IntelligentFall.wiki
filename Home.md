@@ -26,8 +26,15 @@ Se considera un proyecto de ingeniería ambiental, ya que cumple con las caracte
 * Caimanes 
 * Móvil con Android
 
-Alcance
+**Diagrama de funcionamiento **
+![](https://drive.google.com/open?id=0B-j_HxWwb1RfeGRpUWItWEFONzQ)
+
+**Alcance obtenido **
 El proyecto no fue completado debido a ciertas dificultades, lo parte realizada del proyecto fueron el envio de señales en neopixeles en serie y paralelo.. 
+ 
+1. Instalación de Arduino
+2. Se le anexa un controlador Adafruit Flora 
+3. Se instala la librería Adafruit_NeoPixel
 
 
 
