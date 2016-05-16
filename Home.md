@@ -11,7 +11,7 @@ Se considera un proyecto de ingeniería ambiental, ya que cumple con las caracte
 * No obstructivo 
 * Inteligente – personalizado, debido a que se pretende adaptar al usuario en los diversos casos de ciclismo y motociclismo
 
-**Componentes de Hardware **
+**Componentes de Hardware**
 * Wearable Flora (Adafruit)
 
 * Módulo Bluetooth.
